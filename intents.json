@@ -1,0 +1,363 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "\\bhi+\\b",
+        "\\bhello\\b",
+        "\\bhey+\\b",
+        "\\bhiya\\b",
+        "\\byo\\b",
+        "\\bgood\\s?morning\\b",
+        "\\bgood\\s?afternoon\\b",
+        "\\bgood\\s?evening\\b",
+        "what'?s up",
+        "\\bhowdy\\b"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! What can I help you with today?",
+        "Hey! Nice to see you!",
+        "Welcome! Feel free to ask me anything."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "\\bbye+\\b",
+        "\\bgoodbye\\b",
+        "\\bsee you\\b",
+        "\\bcya\\b",
+        "\\bfarewell\\b",
+        "\\blater\\b"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day!",
+        "See you soon!",
+        "Take care!",
+        "Hope to chat with you again soon!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "\\bthanks?\\b",
+        "\\bthank you\\b",
+        "\\bappreciate it\\b",
+        "\\bcheers\\b",
+        "\\bthanks a lot\\b"
+      ],
+      "responses": [
+        "You're very welcome!",
+        "Happy to help!",
+        "Anytime!",
+        "Glad I could help."
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "\\bhow are you\\b",
+        "how'?s it going",
+        "\\bhow are things\\b",
+        "\\bhow do you feel\\b",
+        "\\bare you okay\\b"
+      ],
+      "responses": [
+        "I'm doing great! Thanks for asking.",
+        "I'm doing well and ready to help!",
+        "I'm always happy to chat!"
+      ]
+    },
+    {
+      "tag": "tea",
+      "patterns": [
+        "\\btea\\b",
+        "\\bcoffee\\b",
+        "\\bdrinks?\\b",
+        "\\bbeverage\\b",
+        "\\bhot drink\\b",
+        "\\bcold drink\\b"
+      ],
+      "responses": [
+        "Tea sounds like a great choice!",
+        "Would you like tea or coffee?",
+        "A nice drink always makes the day better."
+      ]
+    },
+    {
+      "tag": "cafe",
+      "patterns": [
+        "\\bcafe\\b",
+        "\\bcafeteria\\b",
+        "\\bcanteen\\b",
+        "\\bcoffee\\s?shop\\b",
+        "\\brestaurant\\b",
+        "\\bfood court\\b"
+      ],
+      "responses": [
+        "The campus has cafés in the main building and near the lecture halls.",
+        "You can grab drinks and snacks from either campus café.",
+        "The cafeteria serves meals throughout the day."
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "\\bfood\\b",
+        "\\beat\\b",
+        "\\bhungry\\b",
+        "\\blunch\\b",
+        "\\bdinner\\b",
+        "\\bbreakfast\\b",
+        "\\bsnack\\b"
+      ],
+      "responses": [
+        "The campus cafeteria serves breakfast, lunch and snacks.",
+        "You can also visit the café for sandwiches and drinks.",
+        "There are several places on campus where you can eat."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "\\blibrary\\b",
+        "\\bstudy\\b",
+        "\\bstudy room\\b",
+        "\\bstudy area\\b",
+        "\\bbooks\\b",
+        "\\bborrow books\\b"
+      ],
+      "responses": [
+        "The library is a quiet place for studying.",
+        "You can borrow books and use the study rooms.",
+        "The library also has computers available for students."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "\\bpython\\b",
+        "\\bprogramming\\b",
+        "\\bcoding\\b",
+        "\\bcode\\b",
+        "\\bdebug\\b",
+        "\\bassignment\\b"
+      ],
+      "responses": [
+        "Python is one of the most popular programming languages.",
+        "Practice is the best way to improve your programming skills.",
+        "I'd be happy to help explain Python concepts."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "\\bhelp\\b",
+        "\\bcan you help\\b",
+        "\\bassist me\\b",
+        "\\bwhat can you do\\b",
+        "\\byour features\\b"
+      ],
+      "responses": [
+        "I can answer campus questions, chat with you, remember your name and favourite colour, and more!",
+        "Try asking me about the library, cafés, food, programming or just have a chat."
+      ]
+    },
+    {
+      "tag": "creator",
+      "patterns": [
+        "\\bwho made you\\b",
+        "\\bwho created you\\b",
+        "\\bwho built you\\b",
+        "\\byour creator\\b"
+      ],
+      "responses": [
+        "I was created as a Python chatbot project.",
+        "I'm a chatbot built using Python, JSON and regular expressions."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "\\bweather\\b",
+        "\\bforecast\\b",
+        "\\bis it raining\\b",
+        "\\bis it sunny\\b",
+        "\\btemperature\\b"
+      ],
+      "responses": [
+        "I can't check live weather, but a weather app can help.",
+        "Unfortunately I don't have access to live weather information."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "\\btime\\b",
+        "\\bwhat time is it\\b",
+        "\\bcurrent time\\b"
+      ],
+      "responses": [
+        "I can't check the current time, but your device clock can.",
+        "Please check your phone or computer for the exact time."
+      ]
+    },
+    {
+      "tag": "feelings_happy",
+      "patterns": [
+        "\\bhappy\\b",
+        "\\bgreat\\b",
+        "\\bawesome\\b",
+        "\\bfantastic\\b",
+        "\\bgood\\b",
+        "\\bexcellent\\b",
+        "\\bexcited\\b"
+      ],
+      "responses": [
+        "That's wonderful to hear!",
+        "I'm happy you're having a good day!",
+        "Awesome! Keep smiling!"
+      ]
+    },
+    {
+      "tag": "feelings_sad",
+      "patterns": [
+        "\\bsad\\b",
+        "\\bunhappy\\b",
+        "\\bdepressed\\b",
+        "\\bdown\\b",
+        "\\bupset\\b"
+      ],
+      "responses": [
+        "I'm sorry to hear that. I'm here if you want to talk.",
+        "That sounds difficult. I hope things get better soon.",
+        "Sometimes talking can help."
+      ]
+    },
+    {
+      "tag": "feelings_angry",
+      "patterns": [
+        "\\bangry\\b",
+        "\\bmad\\b",
+        "\\bannoyed\\b",
+        "\\bfrustrated\\b",
+        "\\bfurious\\b"
+      ],
+      "responses": [
+        "I'm sorry you're feeling that way.",
+        "That sounds frustrating.",
+        "Would you like to talk about what's bothering you?"
+      ]
+    },
+    {
+      "tag": "joke",
+      "patterns": [
+        "\\bjoke\\b",
+        "\\btell me a joke\\b",
+        "\\bmake me laugh\\b",
+        "\\bfunny\\b"
+      ],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "Debugging is like being a detective in a crime movie where you are also the criminal.",
+        "Why do Java developers wear glasses? Because they don't C#."
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "\\bmotivate me\\b",
+        "\\bmotivation\\b",
+        "\\bencourage me\\b",
+        "\\bi need motivation\\b"
+      ],
+      "responses": [
+        "Every expert was once a beginner.",
+        "Keep going. Progress is progress, no matter how small.",
+        "Believe in yourself—you've got this!"
+      ]
+    },
+    {
+      "tag": "age_response",
+      "patterns": [
+        "i'?m (\\d+) years? old",
+        "i am (\\d+) years? old"
+      ],
+      "responses": [
+        "{age} is a great age to keep learning!",
+        "Being {age} is a wonderful stage of life."
+      ]
+    },
+    {
+      "tag": "name_response",
+      "patterns": [
+        "my name is (\\w+)",
+        "call me (\\w+)",
+        "this is (\\w+)"
+      ],
+      "responses": [
+        "Hello {name}, nice to meet you!",
+        "Welcome, {name}!",
+        "It's great to meet you, {name}!"
+      ]
+    },
+    {
+      "tag": "color_response",
+      "patterns": [
+        "colou?r is (\\w+)",
+        "my favourite colou?r is (\\w+)",
+        "i like (\\w+)",
+        "i love (\\w+)"
+      ],
+      "responses": [
+        "{color} is a beautiful colour!",
+        "Great choice! I like {color} too.",
+        "I'll remember that your favourite colour is {color}."
+      ]
+    },
+    {
+      "tag": "exams_grades",
+      "patterns": [
+        "\\bexams?\\b",
+        "\\bwhen are exams\\b",
+        "\\bgrades?\\b",
+        "\\bcheck my grades\\b",
+        "\\bresults\\b"
+      ],
+      "responses": [
+        "Exam dates are published on the student portal under 'Timetable'.",
+        "You can check your grades on the student portal under 'Results'.",
+        "Results are usually released a few weeks after each exam period."
+      ]
+    },
+    {
+      "tag": "clubs_events",
+      "patterns": [
+        "\\bclubs?\\b",
+        "\\bstudent societ(?:y|ies)\\b",
+        "\\bevents?\\b",
+        "\\bupcoming events\\b"
+      ],
+      "responses": [
+        "There are lots of student clubs and societies - check the student union page.",
+        "Upcoming events are usually posted on the campus noticeboard and student app.",
+        "Joining a club is a great way to meet people on campus!"
+      ]
+    },
+    {
+      "tag": "smalltalk_ack",
+      "patterns": [
+        "\\byes\\b",
+        "\\bno\\b",
+        "\\bok(?:ay)?\\b",
+        "\\bmaybe\\b"
+      ],
+      "responses": [
+        "Got it!",
+        "Alright, noted.",
+        "Okay, let me know if there's anything else!"
+      ]
+    }
+  ]
+}
